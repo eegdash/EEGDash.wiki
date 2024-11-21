@@ -8,4 +8,4 @@ To work with Zarr data within SignalStore, you can follow these steps:
 * Create or Load an xarray Dataset and store it on S3.
 * Initialize SignalStore’s to create the necessary MongoDB record pointing to the S3 file.
 
-This is done in 
+This is done in this [script](https://github.com/sccn/EEG-Dash-Data/blob/b741c5a27b4ed48dea06f058948258d2a2bc5818/eegdash/signalstore_data_utils.py#L158) (the attributes contain the location on S3 to store the file). 
