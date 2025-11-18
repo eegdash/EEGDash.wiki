@@ -7,8 +7,8 @@
 - Zenodo
 - https://data.ru.nl/
 
-
 ### Radboud Data Repository
 - https://data.ru.nl/
-- 179 hits for EEG-BIDS
+- 179 hits for EEG-BIDS, and additional for MEG BIDS and iEEG BIDS
 - Requires to sign in with OCRID, sign the aggrement and get an FTP key
+- We know them well
