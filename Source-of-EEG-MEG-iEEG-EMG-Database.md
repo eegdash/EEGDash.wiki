@@ -3,7 +3,7 @@
 - NemarDatasets
 - Science Data Bank
 - FigShare
-- 
+- GIN, Modern Research Data Management for Neuroscience - EEGManyLabs
 - Zenodo
 - https://data.ru.nl/
 
