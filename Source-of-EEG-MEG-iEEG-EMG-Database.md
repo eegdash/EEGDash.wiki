@@ -6,6 +6,7 @@
 - GIN, Modern Research Data Management for Neuroscience - EEGManyLabs
 - Zenodo
 - https://data.ru.nl/
+- EEGNET
 
 ### Radboud Data Repository
 - https://data.ru.nl/
